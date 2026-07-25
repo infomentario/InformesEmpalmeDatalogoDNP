@@ -18,11 +18,12 @@ Consta de tres celdas:
 
 2. Obtener por medio de `requests` las URL de los informes de empalme que tiene cada entidad, de cada sector, en cada período. Esta información se guarda en un fichero llamado *InformesEmpalme.json*.
 
-3. Con base en la información encontrada y almacenada en el fichero *InformesEmpalme.json*, se seleccionan y descargan la información correspondiente. Al finalizar el proceso, estos se comprimen en un fichero ZIP llamado *informe-empalme.zip*.
-
+3. Con base en la información encontrada y almacenada en el fichero *InformesEmpalme.json*, se seleccionan y descargan la información correspondiente. Al finalizar el proceso, si se encuentra marcada la opción **"Comprimir en ZIP al finalizar"**, los archivos descargados se comprimen en un fichero ZIP llamado *informe-empalme.zip*.
 ------
 
 *Acceda aquí al Jupyter Notebook en Google Colab:* [![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/infomentario/InformesEmpalmeDatalogoDNP/blob/main/notebook/InformesEmpalmeDatalogoDNP.ipynb
 )
+
+> El peso de un período completo en formato ZIP supera los 12 GB.
 
 > Si utiliza una cuenta gratuita de Google Colab, no es recomendable descargar más de un período completo; Incluso puede ser conveniente descargar una cantidad menor. Esto se debe a que el entorno de ejecución puede desconectarse antes de que finalicen la descarga y la compresión del archivo ZIP.
